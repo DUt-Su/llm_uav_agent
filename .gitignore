@@ -1,0 +1,16 @@
+#写给git的
+
+# 忽略编译产物
+build/
+install/
+log/
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略 VS Code 个人配置和数据库
+.vscode/
+*.db
+*.db-shm
+*.db-wal
